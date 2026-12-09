@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obrazec – Šolski Oglasnik</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+</head>
+<body>
+    <main class="container">
+        <p><a href="index.html">← Nazaj na oglasnik</a></p>
+        <h1>Obrazec za nov vnos</h1>
+
+        <form>
+            <label for="naslov">Naslov</label>
+            <input id="naslov" name="naslov" type="text" placeholder="Vpiši naslov..." required>
+
+            <label for="kategorija">Kategorija</label>
+            <select id="kategorija" name="kategorija" required>
+                <option value="" selected disabled>Izberi kategorijo</option>
+                <option value="ucbeniki">Učbeniki</option>
+                <option value="oprema">Šolska oprema</option>
+                <option value="dogodki">Dogodki</option>
+            </select>
+
+            <label for="opis">Opis</label>
+            <textarea id="opis" name="opis" placeholder="Podrobnejši opis..." required></textarea>
+
+            <button type="submit">Shrani podatke</button>
+            <button type="reset" class="secondary">Prekliči</button>
+        </form>
+    </main>
+</body>
+</html>
